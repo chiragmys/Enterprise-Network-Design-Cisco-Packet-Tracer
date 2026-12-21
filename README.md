@@ -14,8 +14,6 @@ The complete Cisco Packet Tracer network topology is available in the project fi
 
 **[Enterprise Networking Project.pkt]**
 
-A visual topology screenshot will be added here.
-
 ## Project Objectives
 
 - Design a hierarchical enterprise network.
